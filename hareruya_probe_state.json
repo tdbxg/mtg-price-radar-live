@@ -41063,6 +41063,18 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-11-28T08:58:51+00:00",
       "matches": 8
+    },
+    "bronzetablet": {
+      "name": "Bronze Tablet",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-28T21:05:17+00:00",
+      "matches": 2
+    },
+    "duskurchins": {
+      "name": "Dusk Urchins",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-28T21:05:17+00:00",
+      "matches": 3
     }
   },
   "unmatched": {
