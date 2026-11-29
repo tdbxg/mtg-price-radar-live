@@ -41075,6 +41075,102 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-11-28T21:05:17+00:00",
       "matches": 3
+    },
+    "eradicate": {
+      "name": "Eradicate",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 3
+    },
+    "fearofmissingout": {
+      "name": "Fear of Missing Out",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 14
+    },
+    "huntingpack": {
+      "name": "Hunting Pack",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 2
+    },
+    "restorebalance": {
+      "name": "Restore Balance",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 4
+    },
+    "taoisthermit": {
+      "name": "Taoist Hermit",
+      "cashUsd": 5.7,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 2
+    },
+    "animationmodule": {
+      "name": "Animation Module",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 5
+    },
+    "thrillofpossibility": {
+      "name": "Thrill of Possibility",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 14
+    },
+    "bramblewurm": {
+      "name": "Bramble Wurm",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 14
+    },
+    "burningearth": {
+      "name": "Burning Earth",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 2
+    },
+    "crimsonacolyte": {
+      "name": "Crimson Acolyte",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 2
+    },
+    "divergenttransformations": {
+      "name": "Divergent Transformations",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 8
+    },
+    "dominariasjudgment": {
+      "name": "Dominaria's Judgment",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 2
+    },
+    "huntersliver": {
+      "name": "Hunter Sliver",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 2
+    },
+    "overtaker": {
+      "name": "Overtaker",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 3
+    },
+    "secretofbloodbending": {
+      "name": "Secret of Bloodbending",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 10
+    },
+    "stargaze": {
+      "name": "Stargaze",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-29T08:53:14+00:00",
+      "matches": 5
     }
   },
   "unmatched": {
