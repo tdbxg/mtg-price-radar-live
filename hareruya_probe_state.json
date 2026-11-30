@@ -41183,6 +41183,90 @@
       "cashUsd": 5.2,
       "checkedAt": "2026-11-29T21:23:48+00:00",
       "matches": 14
+    },
+    "gravesifter": {
+      "name": "Grave Sifter",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 3
+    },
+    "kabiraevangel": {
+      "name": "Kabira Evangel",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 3
+    },
+    "rimewindcryomancer": {
+      "name": "Rimewind Cryomancer",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 2
+    },
+    "fumulustheinfestation": {
+      "name": "Fumulus, the Infestation",
+      "cashUsd": 5.3,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 2
+    },
+    "callthecoppercoats": {
+      "name": "Call the Coppercoats",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 6
+    },
+    "exorcist": {
+      "name": "Exorcist",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 3
+    },
+    "felixfiveboots": {
+      "name": "Felix Five-Boots",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 3
+    },
+    "firebowman": {
+      "name": "Fire Bowman",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 2
+    },
+    "lichlordofunx": {
+      "name": "Lich Lord of Unx",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 3
+    },
+    "phelddagrif": {
+      "name": "Phelddagrif",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 9
+    },
+    "willofthejeskai": {
+      "name": "Will of the Jeskai",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 4
+    },
+    "fleetswallower": {
+      "name": "Fleet Swallower",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 6
+    },
+    "greatuncleanone": {
+      "name": "Great Unclean One",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 3
+    },
+    "yidrismaelstromwielder": {
+      "name": "Yidris, Maelstrom Wielder",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-11-30T09:58:57+00:00",
+      "matches": 3
     }
   },
   "unmatched": {
