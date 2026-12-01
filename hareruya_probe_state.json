@@ -41267,6 +41267,120 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-11-30T09:58:57+00:00",
       "matches": 3
+    },
+    "risingwaters": {
+      "name": "Rising Waters",
+      "cashUsd": 12.5,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 3
+    },
+    "puppeteerclique": {
+      "name": "Puppeteer Clique",
+      "cashUsd": 10.0,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 3
+    },
+    "lordskittersewerking": {
+      "name": "Lord Skitter, Sewer King",
+      "cashUsd": 8.0,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 13
+    },
+    "wildnacatl": {
+      "name": "Wild Nacatl",
+      "cashUsd": 8.0,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 8
+    },
+    "forceofvirtue": {
+      "name": "Force of Virtue",
+      "cashUsd": 7.5,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 3
+    },
+    "withgreatpower": {
+      "name": "With Great Power . . .",
+      "cashUsd": 7.5,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 3
+    },
+    "stonehorndignitary": {
+      "name": "Stonehorn Dignitary",
+      "cashUsd": 6.8,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 5
+    },
+    "digthroughtime": {
+      "name": "Dig Through Time",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 18
+    },
+    "splitup": {
+      "name": "Split Up",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 17
+    },
+    "thejollyballoonman": {
+      "name": "The Jolly Balloon Man",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 8
+    },
+    "commanderspock": {
+      "name": "Commander Spock",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 5
+    },
+    "courtofbounty": {
+      "name": "Court of Bounty",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 3
+    },
+    "magusofthetabernacle": {
+      "name": "Magus of the Tabernacle",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 2
+    },
+    "soulguidelantern": {
+      "name": "Soul-Guide Lantern",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 27
+    },
+    "adaptiveautomaton": {
+      "name": "Adaptive Automaton",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 14
+    },
+    "urzaprinceofkroog": {
+      "name": "Urza, Prince of Kroog",
+      "cashUsd": 5.25,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 3
+    },
+    "borealshelf": {
+      "name": "Boreal Shelf",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 2
+    },
+    "fungalshambler": {
+      "name": "Fungal Shambler",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 3
+    },
+    "bladeoftheoni": {
+      "name": "Blade of the Oni",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-01T04:00:11+00:00",
+      "matches": 16
     }
   },
   "unmatched": {
