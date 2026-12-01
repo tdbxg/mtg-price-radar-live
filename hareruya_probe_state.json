@@ -41381,6 +41381,66 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-01T04:00:11+00:00",
       "matches": 16
+    },
+    "thoughtreflection": {
+      "name": "Thought Reflection",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-01T17:30:41+00:00",
+      "matches": 3
+    },
+    "riptidemangler": {
+      "name": "Riptide Mangler",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-01T17:30:41+00:00",
+      "matches": 2
+    },
+    "spellcounter": {
+      "name": "Spell Counter",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-01T17:30:41+00:00",
+      "matches": 60
+    },
+    "sharethespoils": {
+      "name": "Share the Spoils",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-01T17:30:41+00:00",
+      "matches": 5
+    },
+    "knightpaladin": {
+      "name": "Knight Paladin",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-01T17:30:41+00:00",
+      "matches": 16
+    },
+    "likenesslooter": {
+      "name": "Likeness Looter",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-01T17:30:41+00:00",
+      "matches": 14
+    },
+    "masterofdarkrites": {
+      "name": "Master of Dark Rites",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-01T17:30:41+00:00",
+      "matches": 4
+    },
+    "suppressorskyguard": {
+      "name": "Suppressor Skyguard",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-01T17:30:41+00:00",
+      "matches": 1
+    },
+    "wizardsstaff": {
+      "name": "Wizard's Staff",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-01T17:30:41+00:00",
+      "matches": 8
+    },
+    "zirilanoftheclaw": {
+      "name": "Zirilan of the Claw",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-01T17:30:41+00:00",
+      "matches": 2
     }
   },
   "unmatched": {
