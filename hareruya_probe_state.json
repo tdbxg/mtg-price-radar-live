@@ -41441,6 +41441,84 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-01T17:30:41+00:00",
       "matches": 2
+    },
+    "pullfrometernity": {
+      "name": "Pull from Eternity",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-02T11:54:00+00:00",
+      "matches": 4
+    },
+    "restlessreef": {
+      "name": "Restless Reef",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-02T11:54:00+00:00",
+      "matches": 14
+    },
+    "bolgereborsreckoning": {
+      "name": "Bolg, Erebor's Reckoning",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-02T11:54:00+00:00",
+      "matches": 2
+    },
+    "championsvictory": {
+      "name": "Champion's Victory",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-02T11:54:00+00:00",
+      "matches": 2
+    },
+    "chaosshrinesblackcrystal": {
+      "name": "Chaos Shrine's Black Crystal",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-02T11:54:00+00:00",
+      "matches": 4
+    },
+    "planarbirth": {
+      "name": "Planar Birth",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-02T11:54:00+00:00",
+      "matches": 4
+    },
+    "ezurispredation": {
+      "name": "Ezuri's Predation",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-02T11:54:00+00:00",
+      "matches": 15
+    },
+    "imperviousgreatwurm": {
+      "name": "Impervious Greatwurm",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-02T11:54:00+00:00",
+      "matches": 7
+    },
+    "royaltreatment": {
+      "name": "Royal Treatment",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-02T11:54:00+00:00",
+      "matches": 1
+    },
+    "shapeshifter": {
+      "name": "Shapeshifter",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-02T11:54:00+00:00",
+      "matches": 30
+    },
+    "stormfistcrusader": {
+      "name": "Stormfist Crusader",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-02T11:54:00+00:00",
+      "matches": 3
+    },
+    "thranfoundry": {
+      "name": "Thran Foundry",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-02T11:54:00+00:00",
+      "matches": 2
+    },
+    "vampireskiss": {
+      "name": "Vampire's Kiss",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-02T11:54:00+00:00",
+      "matches": 2
     }
   },
   "unmatched": {
