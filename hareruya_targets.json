@@ -868,6 +868,10 @@
     "language": "JP"
   },
   {
+    "productId": "404",
+    "language": "EN"
+  },
+  {
     "productId": "417",
     "language": "EN"
   },
@@ -44388,6 +44392,14 @@
     "language": "JP"
   },
   {
+    "productId": "39272",
+    "language": "EN"
+  },
+  {
+    "productId": "39272",
+    "language": "JP"
+  },
+  {
     "productId": "39289",
     "language": "EN"
   },
@@ -44729,6 +44741,14 @@
   },
   {
     "productId": "39521",
+    "language": "JP"
+  },
+  {
+    "productId": "39524",
+    "language": "EN"
+  },
+  {
+    "productId": "39524",
     "language": "JP"
   },
   {
@@ -47237,6 +47257,14 @@
   },
   {
     "productId": "40662",
+    "language": "JP"
+  },
+  {
+    "productId": "40666",
+    "language": "EN"
+  },
+  {
+    "productId": "40666",
     "language": "JP"
   },
   {
@@ -50262,6 +50290,14 @@
   {
     "productId": "42732",
     "language": "EN"
+  },
+  {
+    "productId": "42746",
+    "language": "EN"
+  },
+  {
+    "productId": "42746",
+    "language": "JP"
   },
   {
     "productId": "42747",
@@ -58597,6 +58633,14 @@
   },
   {
     "productId": "48197",
+    "language": "JP"
+  },
+  {
+    "productId": "48198",
+    "language": "EN"
+  },
+  {
+    "productId": "48198",
     "language": "JP"
   },
   {
@@ -72228,6 +72272,14 @@
     "language": "JP"
   },
   {
+    "productId": "56138",
+    "language": "EN"
+  },
+  {
+    "productId": "56138",
+    "language": "JP"
+  },
+  {
     "productId": "56140",
     "language": "EN"
   },
@@ -77878,6 +77930,10 @@
   {
     "productId": "66907",
     "language": "JP"
+  },
+  {
+    "productId": "66909",
+    "language": "EN"
   },
   {
     "productId": "66934",
@@ -89524,6 +89580,10 @@
     "language": "EN"
   },
   {
+    "productId": "80359",
+    "language": "EN"
+  },
+  {
     "productId": "80361",
     "language": "EN"
   },
@@ -98948,6 +99008,10 @@
     "language": "JP"
   },
   {
+    "productId": "91094",
+    "language": "EN"
+  },
+  {
     "productId": "91102",
     "language": "EN"
   },
@@ -99298,6 +99362,10 @@
   {
     "productId": "91451",
     "language": "JP"
+  },
+  {
+    "productId": "91455",
+    "language": "EN"
   },
   {
     "productId": "91463",
@@ -99860,6 +99928,10 @@
     "language": "JP"
   },
   {
+    "productId": "91958",
+    "language": "EN"
+  },
+  {
     "productId": "91963",
     "language": "EN"
   },
@@ -100325,6 +100397,14 @@
   },
   {
     "productId": "92131",
+    "language": "JP"
+  },
+  {
+    "productId": "92133",
+    "language": "EN"
+  },
+  {
+    "productId": "92133",
     "language": "JP"
   },
   {
@@ -116400,6 +116480,10 @@
     "language": "EN"
   },
   {
+    "productId": "107236",
+    "language": "EN"
+  },
+  {
     "productId": "107237",
     "language": "EN"
   },
@@ -116453,6 +116537,10 @@
   },
   {
     "productId": "107253",
+    "language": "EN"
+  },
+  {
+    "productId": "107254",
     "language": "EN"
   },
   {
@@ -116929,6 +117017,10 @@
   },
   {
     "productId": "108017",
+    "language": "EN"
+  },
+  {
+    "productId": "108018",
     "language": "EN"
   },
   {
@@ -120225,6 +120317,10 @@
   },
   {
     "productId": "111038",
+    "language": "EN"
+  },
+  {
+    "productId": "111049",
     "language": "EN"
   },
   {
@@ -126860,6 +126956,10 @@
     "language": "JP"
   },
   {
+    "productId": "115770",
+    "language": "EN"
+  },
+  {
     "productId": "115771",
     "language": "EN"
   },
@@ -128082,6 +128182,10 @@
   {
     "productId": "116016",
     "language": "JP"
+  },
+  {
+    "productId": "116017",
+    "language": "EN"
   },
   {
     "productId": "116018",
@@ -130281,6 +130385,10 @@
   },
   {
     "productId": "118396",
+    "language": "EN"
+  },
+  {
+    "productId": "118397",
     "language": "EN"
   },
   {
@@ -153733,6 +153841,14 @@
   },
   {
     "productId": "136480",
+    "language": "JP"
+  },
+  {
+    "productId": "136482",
+    "language": "EN"
+  },
+  {
+    "productId": "136482",
     "language": "JP"
   },
   {
@@ -180972,6 +181088,10 @@
     "language": "JP"
   },
   {
+    "productId": "152545",
+    "language": "EN"
+  },
+  {
     "productId": "152564",
     "language": "EN"
   },
@@ -181885,6 +182005,14 @@
   },
   {
     "productId": "154334",
+    "language": "JP"
+  },
+  {
+    "productId": "154339",
+    "language": "EN"
+  },
+  {
+    "productId": "154339",
     "language": "JP"
   },
   {
@@ -183117,6 +183245,14 @@
   },
   {
     "productId": "154862",
+    "language": "JP"
+  },
+  {
+    "productId": "154867",
+    "language": "EN"
+  },
+  {
+    "productId": "154867",
     "language": "JP"
   },
   {
@@ -185082,6 +185218,10 @@
   {
     "productId": "155402",
     "language": "JP"
+  },
+  {
+    "productId": "155407",
+    "language": "EN"
   },
   {
     "productId": "155408",
@@ -233072,6 +233212,14 @@
     "language": "JP"
   },
   {
+    "productId": "183985",
+    "language": "EN"
+  },
+  {
+    "productId": "183985",
+    "language": "JP"
+  },
+  {
     "productId": "183986",
     "language": "EN"
   },
@@ -233237,6 +233385,14 @@
   },
   {
     "productId": "184007",
+    "language": "JP"
+  },
+  {
+    "productId": "184009",
+    "language": "EN"
+  },
+  {
+    "productId": "184009",
     "language": "JP"
   },
   {
@@ -253297,6 +253453,10 @@
   },
   {
     "productId": "201528",
+    "language": "EN"
+  },
+  {
+    "productId": "201692",
     "language": "EN"
   }
 ]
