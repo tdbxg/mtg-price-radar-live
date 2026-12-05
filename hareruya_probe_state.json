@@ -41711,6 +41711,36 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-04T21:33:02+00:00",
       "matches": 4
+    },
+    "levitation": {
+      "name": "Levitation",
+      "cashUsd": 7.2,
+      "checkedAt": "2026-12-05T09:14:19+00:00",
+      "matches": 6
+    },
+    "kaboom": {
+      "name": "Kaboom!",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-05T09:14:19+00:00",
+      "matches": 2
+    },
+    "grimpoppet": {
+      "name": "Grim Poppet",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-05T09:14:19+00:00",
+      "matches": 3
+    },
+    "salvagetitan": {
+      "name": "Salvage Titan",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-05T09:14:19+00:00",
+      "matches": 4
+    },
+    "templealtisaur": {
+      "name": "Temple Altisaur",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-05T09:14:19+00:00",
+      "matches": 5
     }
   },
   "unmatched": {
