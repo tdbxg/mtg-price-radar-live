@@ -41795,6 +41795,12 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-06T08:59:03+00:00",
       "matches": 4
+    },
+    "hitit": {
+      "name": "Hit It!",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-06T21:23:38+00:00",
+      "matches": 8
     }
   },
   "unmatched": {
