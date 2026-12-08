@@ -41915,6 +41915,24 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-08T03:04:35+00:00",
       "matches": 1
+    },
+    "deathgrasp": {
+      "name": "Death Grasp",
+      "cashUsd": 8.5,
+      "checkedAt": "2026-12-08T11:56:42+00:00",
+      "matches": 2
+    },
+    "worstfears": {
+      "name": "Worst Fears",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-08T11:56:42+00:00",
+      "matches": 4
+    },
+    "contractualsafeguard": {
+      "name": "Contractual Safeguard",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-08T11:56:42+00:00",
+      "matches": 6
     }
   },
   "unmatched": {
