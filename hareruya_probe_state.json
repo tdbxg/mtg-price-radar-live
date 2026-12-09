@@ -41933,6 +41933,18 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-08T11:56:42+00:00",
       "matches": 6
+    },
+    "mysticdenial": {
+      "name": "Mystic Denial",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-09T00:12:04+00:00",
+      "matches": 1
+    },
+    "returntotheranks": {
+      "name": "Return to the Ranks",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-09T00:12:04+00:00",
+      "matches": 4
     }
   },
   "unmatched": {
