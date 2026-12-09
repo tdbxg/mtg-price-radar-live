@@ -41945,6 +41945,18 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-09T00:12:04+00:00",
       "matches": 4
+    },
+    "electroassaultingbattery": {
+      "name": "Electro, Assaulting Battery",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-09T12:55:46+00:00",
+      "matches": 10
+    },
+    "avatarswrath": {
+      "name": "Avatar's Wrath",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-09T12:55:46+00:00",
+      "matches": 10
     }
   },
   "unmatched": {
