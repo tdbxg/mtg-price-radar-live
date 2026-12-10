@@ -41957,6 +41957,108 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-09T12:55:46+00:00",
       "matches": 10
+    },
+    "ramosiancaptain": {
+      "name": "Ramosian Captain",
+      "cashUsd": 9.0,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 2
+    },
+    "bereavement": {
+      "name": "Bereavement",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 2
+    },
+    "captiveaudience": {
+      "name": "Captive Audience",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 3
+    },
+    "ebondragon": {
+      "name": "Ebon Dragon",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 3
+    },
+    "fightingdrake": {
+      "name": "Fighting Drake",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 1
+    },
+    "militiaspride": {
+      "name": "Militia's Pride",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 3
+    },
+    "whisperingspecter": {
+      "name": "Whispering Specter",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 2
+    },
+    "artiststalent": {
+      "name": "Artist's Talent",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 10
+    },
+    "bootleggersstash": {
+      "name": "Bootleggers' Stash",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 9
+    },
+    "dataprofessorofhumanities": {
+      "name": "Data, Professor of Humanities",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 3
+    },
+    "goblingeneral": {
+      "name": "Goblin General",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 3
+    },
+    "rakdostheshowstopper": {
+      "name": "Rakdos, the Showstopper",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 6
+    },
+    "rivazoftheclaw": {
+      "name": "Rivaz of the Claw",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 3
+    },
+    "blightwingbandit": {
+      "name": "Blightwing Bandit",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 3
+    },
+    "brazenbluff": {
+      "name": "Brazen Bluff",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 8
+    },
+    "ostracize": {
+      "name": "Ostracize",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 4
+    },
+    "thalakosdeceiver": {
+      "name": "Thalakos Deceiver",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-10T04:19:28+00:00",
+      "matches": 1
     }
   },
   "unmatched": {
