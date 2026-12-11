@@ -42065,6 +42065,54 @@
       "cashUsd": 5.2,
       "checkedAt": "2026-12-10T15:27:49+00:00",
       "matches": 6
+    },
+    "patriciansscorn": {
+      "name": "Patrician's Scorn",
+      "cashUsd": 9.0,
+      "checkedAt": "2026-12-11T06:41:09+00:00",
+      "matches": 2
+    },
+    "mindleechmass": {
+      "name": "Mindleech Mass",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-11T06:41:09+00:00",
+      "matches": 3
+    },
+    "sunkenfield": {
+      "name": "Sunken Field",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-11T06:41:09+00:00",
+      "matches": 2
+    },
+    "zamrielseraphofsteel": {
+      "name": "Zamriel, Seraph of Steel",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-11T06:41:09+00:00",
+      "matches": 2
+    },
+    "planetkiller": {
+      "name": "Planet Killer",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-11T06:41:09+00:00",
+      "matches": 5
+    },
+    "botanicalsanctum": {
+      "name": "Botanical Sanctum",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-11T06:41:09+00:00",
+      "matches": 22
+    },
+    "whiteplumeadventurer": {
+      "name": "White Plume Adventurer",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-11T06:41:09+00:00",
+      "matches": 10
+    },
+    "soulcollector": {
+      "name": "Soul Collector",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-11T06:41:09+00:00",
+      "matches": 5
     }
   },
   "unmatched": {
