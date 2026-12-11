@@ -42113,6 +42113,24 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-11T06:41:09+00:00",
       "matches": 5
+    },
+    "warriorsstand": {
+      "name": "Warrior's Stand",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-11T16:32:03+00:00",
+      "matches": 1
+    },
+    "corrupteunuchs": {
+      "name": "Corrupt Eunuchs",
+      "cashUsd": 5.3,
+      "checkedAt": "2026-12-11T16:32:03+00:00",
+      "matches": 2
+    },
+    "explorationbroodship": {
+      "name": "Exploration Broodship",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-11T16:32:03+00:00",
+      "matches": 4
     }
   },
   "unmatched": {
