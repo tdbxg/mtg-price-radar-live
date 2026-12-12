@@ -42131,6 +42131,30 @@
       "cashUsd": 5.2,
       "checkedAt": "2026-12-11T16:32:03+00:00",
       "matches": 4
+    },
+    "linessazephyrmage": {
+      "name": "Linessa, Zephyr Mage",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-12T06:38:00+00:00",
+      "matches": 2
+    },
+    "orcishlibrarian": {
+      "name": "Orcish Librarian",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-12T06:38:00+00:00",
+      "matches": 2
+    },
+    "silverfurpartisan": {
+      "name": "Silverfur Partisan",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-12T06:38:00+00:00",
+      "matches": 3
+    },
+    "sundroplet": {
+      "name": "Sun Droplet",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-12T06:38:00+00:00",
+      "matches": 2
     }
   },
   "unmatched": {
