@@ -42155,6 +42155,102 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-12T06:38:00+00:00",
       "matches": 2
+    },
+    "deceiverexarch": {
+      "name": "Deceiver Exarch",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 4
+    },
+    "charmingprince": {
+      "name": "Charming Prince",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 16
+    },
+    "primalcommand": {
+      "name": "Primal Command",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 11
+    },
+    "myriadlandscape": {
+      "name": "Myriad Landscape",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 17
+    },
+    "thelostandthedamned": {
+      "name": "The Lost and the Damned",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 3
+    },
+    "wanderingfumarole": {
+      "name": "Wandering Fumarole",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 7
+    },
+    "titanoflittjara": {
+      "name": "Titan of Littjara",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 5
+    },
+    "entishrestoration": {
+      "name": "Entish Restoration",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 6
+    },
+    "faeriebladecrafter": {
+      "name": "Faerie Bladecrafter",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 2
+    },
+    "pulmonicsliver": {
+      "name": "Pulmonic Sliver",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 5
+    },
+    "siegebehemoth": {
+      "name": "Siege Behemoth",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 3
+    },
+    "ainokstrikeleader": {
+      "name": "Ainok Strike Leader",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 4
+    },
+    "brasssquire": {
+      "name": "Brass Squire",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 6
+    },
+    "ashcoatbear": {
+      "name": "Ashcoat Bear",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 2
+    },
+    "stridehangarautomaton": {
+      "name": "Stridehangar Automaton",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 4
+    },
+    "themimeoplasm": {
+      "name": "The Mimeoplasm",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-13T05:17:35+00:00",
+      "matches": 4
     }
   },
   "unmatched": {
