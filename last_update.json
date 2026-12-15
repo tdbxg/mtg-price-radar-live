@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T10:53:38+00:00",
-  "cardKingdomCreatedAt": "2026-12-15 02:09:47",
-  "sealedCreatedAt": "2026-12-15 02:09:56",
+  "generatedAt": "2026-12-15T20:24:40+00:00",
+  "cardKingdomCreatedAt": "2026-12-15 12:10:55",
+  "sealedCreatedAt": "2026-12-15 12:11:06",
   "usdCny": 6.701737,
   "fxUpdatedAt": "Tue, 15 Dec 2026 00:02:31 +0000",
-  "cards": 155417,
-  "sealed": 2418,
-  "missingCn": 111,
+  "cards": 155422,
+  "sealed": 2417,
+  "missingCn": 112,
   "missingImage": 0,
   "updateMode": "github-actions-static",
   "scryfallMarketSource": "Last successful Scryfall public USD/EUR snapshot",
@@ -16,7 +16,7 @@
   "cardImagesCached": 186,
   "cardImagesFetched": 0,
   "cardImagesMissing": 0,
-  "sealedImagesCached": 2418,
+  "sealedImagesCached": 2417,
   "sealedImagesFetched": 0,
   "sealedImagesMissing": 0
 }
