@@ -42377,6 +42377,72 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-15T10:54:25+00:00",
       "matches": 4
+    },
+    "mischievousquanar": {
+      "name": "Mischievous Quanar",
+      "cashUsd": 7.2,
+      "checkedAt": "2026-12-16T06:40:44+00:00",
+      "matches": 4
+    },
+    "aquitectswill": {
+      "name": "Aquitect's Will",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-16T06:40:44+00:00",
+      "matches": 2
+    },
+    "breakingpoint": {
+      "name": "Breaking Point",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-16T06:40:44+00:00",
+      "matches": 2
+    },
+    "eaterofthedead": {
+      "name": "Eater of the Dead",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-16T06:40:44+00:00",
+      "matches": 2
+    },
+    "kimahrivaliantguardian": {
+      "name": "Kimahri, Valiant Guardian",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-16T06:40:44+00:00",
+      "matches": 4
+    },
+    "safehaven": {
+      "name": "Safe Haven",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-16T06:40:44+00:00",
+      "matches": 5
+    },
+    "okauneyeofchaos": {
+      "name": "Okaun, Eye of Chaos",
+      "cashUsd": 5.3,
+      "checkedAt": "2026-12-16T06:40:44+00:00",
+      "matches": 6
+    },
+    "breathstealerscrypt": {
+      "name": "Breathstealer's Crypt",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-16T06:40:44+00:00",
+      "matches": 2
+    },
+    "eidolonofthegreatrevel": {
+      "name": "Eidolon of the Great Revel",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-16T06:40:44+00:00",
+      "matches": 15
+    },
+    "mythunbound": {
+      "name": "Myth Unbound",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-16T06:40:44+00:00",
+      "matches": 2
+    },
+    "whelmingwave": {
+      "name": "Whelming Wave",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-16T06:40:44+00:00",
+      "matches": 2
     }
   },
   "unmatched": {
