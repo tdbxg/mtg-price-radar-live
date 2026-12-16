@@ -42443,6 +42443,18 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-16T06:40:44+00:00",
       "matches": 2
+    },
+    "mothdustchangeling": {
+      "name": "Mothdust Changeling",
+      "cashUsd": 7.2,
+      "checkedAt": "2026-12-16T21:51:33+00:00",
+      "matches": 5
+    },
+    "ruleslawyer": {
+      "name": "Rules Lawyer",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-16T21:51:33+00:00",
+      "matches": 1
     }
   },
   "unmatched": {
