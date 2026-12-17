@@ -42473,6 +42473,12 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-17T07:23:54+00:00",
       "matches": 3
+    },
+    "necrondeathmark": {
+      "name": "Necron Deathmark",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-17T18:31:39+00:00",
+      "matches": 3
     }
   },
   "unmatched": {
