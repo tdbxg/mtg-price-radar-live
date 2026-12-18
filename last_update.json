@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T06:44:26+00:00",
-  "cardKingdomCreatedAt": "2026-12-17 22:09:04",
-  "sealedCreatedAt": "2026-12-17 22:09:11",
+  "generatedAt": "2026-12-18T18:12:55+00:00",
+  "cardKingdomCreatedAt": "2026-12-18 10:08:59",
+  "sealedCreatedAt": "2026-12-18 09:08:59",
   "usdCny": 6.713024,
   "fxUpdatedAt": "Fri, 18 Dec 2026 00:02:31 +0000",
-  "cards": 155464,
+  "cards": 155469,
   "sealed": 2418,
   "missingCn": 152,
   "missingImage": 0,
@@ -16,7 +16,7 @@
   "cardImagesCached": 186,
   "cardImagesFetched": 0,
   "cardImagesMissing": 0,
-  "sealedImagesCached": 2416,
-  "sealedImagesFetched": 2,
+  "sealedImagesCached": 2418,
+  "sealedImagesFetched": 0,
   "sealedImagesMissing": 0
 }

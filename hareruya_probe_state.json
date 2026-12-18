@@ -42539,6 +42539,18 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-18T06:45:18+00:00",
       "matches": 1
+    },
+    "tchallatheblackpanther": {
+      "name": "T'Challa, the Black Panther",
+      "cashUsd": 12.0,
+      "checkedAt": "2026-12-18T18:13:43+00:00",
+      "matches": 13
+    },
+    "captainamericateamleader": {
+      "name": "Captain America, Team Leader",
+      "cashUsd": 9.0,
+      "checkedAt": "2026-12-18T18:13:43+00:00",
+      "matches": 2
     }
   },
   "unmatched": {
