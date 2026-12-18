@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T18:30:55+00:00",
-  "cardKingdomCreatedAt": "2026-12-17 10:09:13",
-  "sealedCreatedAt": "2026-12-17 10:09:21",
-  "usdCny": 6.711881,
-  "fxUpdatedAt": "Thu, 17 Dec 2026 00:02:32 +0000",
+  "generatedAt": "2026-12-18T06:44:26+00:00",
+  "cardKingdomCreatedAt": "2026-12-17 22:09:04",
+  "sealedCreatedAt": "2026-12-17 22:09:11",
+  "usdCny": 6.713024,
+  "fxUpdatedAt": "Fri, 18 Dec 2026 00:02:31 +0000",
   "cards": 155464,
-  "sealed": 2417,
+  "sealed": 2418,
   "missingCn": 152,
   "missingImage": 0,
   "updateMode": "github-actions-static",
@@ -16,7 +16,7 @@
   "cardImagesCached": 186,
   "cardImagesFetched": 0,
   "cardImagesMissing": 0,
-  "sealedImagesCached": 2417,
-  "sealedImagesFetched": 0,
+  "sealedImagesCached": 2416,
+  "sealedImagesFetched": 2,
   "sealedImagesMissing": 0
 }
