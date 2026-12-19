@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T18:12:55+00:00",
-  "cardKingdomCreatedAt": "2026-12-18 10:08:59",
-  "fastRows": 41615,
+  "generatedAt": "2026-12-19T06:27:13+00:00",
+  "cardKingdomCreatedAt": "2026-12-18 22:08:23",
+  "fastRows": 41668,
   "topRows": 5000,
   "fullRows": 155469,
   "files": {
-    "ck_buylist_fast_high_recent.csv": 13389913,
-    "ck_buylist_top5000.csv": 1636247,
-    "ck_buylist_full.csv.gz": 9160772
+    "ck_buylist_fast_high_recent.csv": 13412380,
+    "ck_buylist_top5000.csv": 1635590,
+    "ck_buylist_full.csv.gz": 9161502
   }
 }

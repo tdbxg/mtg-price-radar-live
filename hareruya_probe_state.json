@@ -42551,6 +42551,66 @@
       "cashUsd": 9.0,
       "checkedAt": "2026-12-18T18:13:43+00:00",
       "matches": 2
+    },
+    "mercadianbazaar": {
+      "name": "Mercadian Bazaar",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-19T06:27:58+00:00",
+      "matches": 2
+    },
+    "noblepurpose": {
+      "name": "Noble Purpose",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-19T06:27:58+00:00",
+      "matches": 5
+    },
+    "nomadstadium": {
+      "name": "Nomad Stadium",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-19T06:27:58+00:00",
+      "matches": 2
+    },
+    "senseigoldentail": {
+      "name": "Sensei Golden-Tail",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-19T06:27:58+00:00",
+      "matches": 4
+    },
+    "nyxweaver": {
+      "name": "Nyx Weaver",
+      "cashUsd": 5.6,
+      "checkedAt": "2026-12-19T06:27:58+00:00",
+      "matches": 2
+    },
+    "thryxthesuddenstorm": {
+      "name": "Thryx, the Sudden Storm",
+      "cashUsd": 5.25,
+      "checkedAt": "2026-12-19T06:27:58+00:00",
+      "matches": 3
+    },
+    "anarchy": {
+      "name": "Anarchy",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-19T06:27:58+00:00",
+      "matches": 2
+    },
+    "mysticaldispute": {
+      "name": "Mystical Dispute",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-19T06:27:58+00:00",
+      "matches": 10
+    },
+    "machinegodseffigy": {
+      "name": "Machine God's Effigy",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-19T06:27:58+00:00",
+      "matches": 4
+    },
+    "ratkingpalepiper": {
+      "name": "Rat King, Pale Piper",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-19T06:27:58+00:00",
+      "matches": 2
     }
   },
   "unmatched": {
