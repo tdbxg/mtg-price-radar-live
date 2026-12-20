@@ -42611,6 +42611,54 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-19T06:27:58+00:00",
       "matches": 2
+    },
+    "notoriousthrong": {
+      "name": "Notorious Throng",
+      "cashUsd": 30.0,
+      "checkedAt": "2026-12-20T06:35:25+00:00",
+      "matches": 6
+    },
+    "abstergoentertainment": {
+      "name": "Abstergo Entertainment",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-20T06:35:25+00:00",
+      "matches": 10
+    },
+    "familysfavor": {
+      "name": "Family's Favor",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-20T06:35:25+00:00",
+      "matches": 6
+    },
+    "predatorysliver": {
+      "name": "Predatory Sliver",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-20T06:35:25+00:00",
+      "matches": 5
+    },
+    "dunechanter": {
+      "name": "Dune Chanter",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-20T06:35:25+00:00",
+      "matches": 4
+    },
+    "platedsliver": {
+      "name": "Plated Sliver",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-20T06:35:25+00:00",
+      "matches": 2
+    },
+    "secretsofthedead": {
+      "name": "Secrets of the Dead",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-20T06:35:25+00:00",
+      "matches": 4
+    },
+    "sergeantjohnbenton": {
+      "name": "Sergeant John Benton",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-20T06:35:25+00:00",
+      "matches": 12
     }
   },
   "unmatched": {
