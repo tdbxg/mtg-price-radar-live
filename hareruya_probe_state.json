@@ -43505,6 +43505,60 @@
       "cashUsd": 5.2,
       "checkedAt": "2026-12-23T19:40:36+00:00",
       "matches": 4
+    },
+    "primariseliminator": {
+      "name": "Primaris Eliminator",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-24T07:31:00+00:00",
+      "matches": 3
+    },
+    "entrailsfeaster": {
+      "name": "Entrails Feaster",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-24T07:31:00+00:00",
+      "matches": 2
+    },
+    "rakdoscarnarium": {
+      "name": "Rakdos Carnarium",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-24T07:31:00+00:00",
+      "matches": 3
+    },
+    "cavalierofthorns": {
+      "name": "Cavalier of Thorns",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-24T07:31:00+00:00",
+      "matches": 7
+    },
+    "farwanderings": {
+      "name": "Far Wanderings",
+      "cashUsd": 5.5,
+      "checkedAt": "2026-12-24T07:31:00+00:00",
+      "matches": 2
+    },
+    "ballyrushbanneret": {
+      "name": "Ballyrush Banneret",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-24T07:31:00+00:00",
+      "matches": 2
+    },
+    "foliooffancies": {
+      "name": "Folio of Fancies",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-24T07:31:00+00:00",
+      "matches": 8
+    },
+    "leoninelder": {
+      "name": "Leonin Elder",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-24T07:31:00+00:00",
+      "matches": 4
+    },
+    "voroshthehunter": {
+      "name": "Vorosh, the Hunter",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-24T07:31:00+00:00",
+      "matches": 2
     }
   },
   "unmatched": {
