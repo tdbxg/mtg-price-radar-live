@@ -43559,6 +43559,60 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-24T07:31:00+00:00",
       "matches": 2
+    },
+    "glimpsetheimpossible": {
+      "name": "Glimpse the Impossible",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-25T07:45:32+00:00",
+      "matches": 3
+    },
+    "demoniccounsel": {
+      "name": "Demonic Counsel",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-25T07:45:32+00:00",
+      "matches": 11
+    },
+    "jeditojanen": {
+      "name": "Jedit Ojanen",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-25T07:45:32+00:00",
+      "matches": 4
+    },
+    "shiftingsky": {
+      "name": "Shifting Sky",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-25T07:45:32+00:00",
+      "matches": 3
+    },
+    "acorncatapult": {
+      "name": "Acorn Catapult",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-25T07:45:32+00:00",
+      "matches": 3
+    },
+    "dataexploringhumanity": {
+      "name": "Data, Exploring Humanity",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-25T07:45:32+00:00",
+      "matches": 7
+    },
+    "dourportmage": {
+      "name": "Dour Port-Mage",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-25T07:45:32+00:00",
+      "matches": 14
+    },
+    "snake": {
+      "name": "Snake",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-25T07:45:32+00:00",
+      "matches": 60
+    },
+    "mishraswarmachine": {
+      "name": "Mishra's War Machine",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-25T07:45:32+00:00",
+      "matches": 3
     }
   },
   "unmatched": {
