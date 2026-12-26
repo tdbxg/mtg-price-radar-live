@@ -43613,6 +43613,12 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-25T07:45:32+00:00",
       "matches": 3
+    },
+    "zodiacsnake": {
+      "name": "Zodiac Snake",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-26T07:23:28+00:00",
+      "matches": 1
     }
   },
   "unmatched": {
