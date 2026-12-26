@@ -43619,6 +43619,42 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-26T07:23:28+00:00",
       "matches": 1
+    },
+    "cyberdriveawakener": {
+      "name": "Cyberdrive Awakener",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-26T18:14:00+00:00",
+      "matches": 10
+    },
+    "faeriemiscreant": {
+      "name": "Faerie Miscreant",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-26T18:14:00+00:00",
+      "matches": 3
+    },
+    "behemothofvault0": {
+      "name": "Behemoth of Vault 0",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-26T18:14:00+00:00",
+      "matches": 5
+    },
+    "dauntlessdourbark": {
+      "name": "Dauntless Dourbark",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-26T18:14:00+00:00",
+      "matches": 7
+    },
+    "rishadancutpurse": {
+      "name": "Rishadan Cutpurse",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-26T18:14:00+00:00",
+      "matches": 2
+    },
+    "storybookride": {
+      "name": "Storybook Ride",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-26T18:14:00+00:00",
+      "matches": 2
     }
   },
   "unmatched": {
