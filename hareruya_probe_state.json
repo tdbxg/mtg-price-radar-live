@@ -43655,6 +43655,30 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-26T18:14:00+00:00",
       "matches": 2
+    },
+    "sistersofstonedeath": {
+      "name": "Sisters of Stone Death",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-27T07:23:58+00:00",
+      "matches": 2
+    },
+    "theflux": {
+      "name": "The Flux",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-27T07:23:58+00:00",
+      "matches": 25
+    },
+    "colossalmajesty": {
+      "name": "Colossal Majesty",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-27T07:23:58+00:00",
+      "matches": 9
+    },
+    "dramaticentrance": {
+      "name": "Dramatic Entrance",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-27T07:23:58+00:00",
+      "matches": 4
     }
   },
   "unmatched": {
