@@ -43715,6 +43715,30 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-28T08:21:03+00:00",
       "matches": 6
+    },
+    "docksidechef": {
+      "name": "Dockside Chef",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-28T23:27:15+00:00",
+      "matches": 2
+    },
+    "heedlessone": {
+      "name": "Heedless One",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-28T23:27:15+00:00",
+      "matches": 2
+    },
+    "riteofpassage": {
+      "name": "Rite of Passage",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-28T23:27:15+00:00",
+      "matches": 6
+    },
+    "windcragsiege": {
+      "name": "Windcrag Siege",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-28T23:27:15+00:00",
+      "matches": 11
     }
   },
   "unmatched": {
