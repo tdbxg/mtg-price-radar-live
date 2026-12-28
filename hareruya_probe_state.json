@@ -43685,6 +43685,36 @@
       "cashUsd": 5.2,
       "checkedAt": "2026-12-27T18:35:10+00:00",
       "matches": 4
+    },
+    "leafcrownedelder": {
+      "name": "Leaf-Crowned Elder",
+      "cashUsd": 9.2,
+      "checkedAt": "2026-12-28T08:21:03+00:00",
+      "matches": 6
+    },
+    "gruulsignet": {
+      "name": "Gruul Signet",
+      "cashUsd": 5.2,
+      "checkedAt": "2026-12-28T08:21:03+00:00",
+      "matches": 25
+    },
+    "vashtanerada": {
+      "name": "Vashta Nerada",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-28T08:21:03+00:00",
+      "matches": 12
+    },
+    "rapaciousguest": {
+      "name": "Rapacious Guest",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-28T08:21:03+00:00",
+      "matches": 6
+    },
+    "summonespervaligarmanda": {
+      "name": "Summon: Esper Valigarmanda",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-28T08:21:03+00:00",
+      "matches": 6
     }
   },
   "unmatched": {
