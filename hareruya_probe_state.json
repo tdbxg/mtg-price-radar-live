@@ -43811,6 +43811,30 @@
       "cashUsd": 5.0,
       "checkedAt": "2026-12-31T08:01:36+00:00",
       "matches": 12
+    },
+    "liarspendulum": {
+      "name": "Liar's Pendulum",
+      "cashUsd": 9.0,
+      "checkedAt": "2026-12-31T20:37:24+00:00",
+      "matches": 3
+    },
+    "kentarothesmilingcat": {
+      "name": "Kentaro, the Smiling Cat",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-31T20:37:24+00:00",
+      "matches": 3
+    },
+    "readtherunes": {
+      "name": "Read the Runes",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-31T20:37:24+00:00",
+      "matches": 2
+    },
+    "lyna": {
+      "name": "Lyna",
+      "cashUsd": 5.3,
+      "checkedAt": "2026-12-31T20:37:24+00:00",
+      "matches": 3
     }
   },
   "unmatched": {
