@@ -43769,6 +43769,48 @@
       "cashUsd": 5.2,
       "checkedAt": "2026-12-30T08:01:40+00:00",
       "matches": 10
+    },
+    "darkdeed": {
+      "name": "Dark Deed",
+      "cashUsd": 7.5,
+      "checkedAt": "2026-12-31T08:01:36+00:00",
+      "matches": 1
+    },
+    "ghitufireeater": {
+      "name": "Ghitu Fire-Eater",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-31T08:01:36+00:00",
+      "matches": 3
+    },
+    "goblinburrows": {
+      "name": "Goblin Burrows",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-31T08:01:36+00:00",
+      "matches": 2
+    },
+    "grandmasterofflowers": {
+      "name": "Grand Master of Flowers",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-31T08:01:36+00:00",
+      "matches": 5
+    },
+    "sunscorcheddesert": {
+      "name": "Sunscorched Desert",
+      "cashUsd": 6.0,
+      "checkedAt": "2026-12-31T08:01:36+00:00",
+      "matches": 3
+    },
+    "crystalinhumanprincess": {
+      "name": "Crystal, Inhuman Princess",
+      "cashUsd": 5.6,
+      "checkedAt": "2026-12-31T08:01:36+00:00",
+      "matches": 3
+    },
+    "avengersassemble": {
+      "name": "Avengers Assemble!",
+      "cashUsd": 5.0,
+      "checkedAt": "2026-12-31T08:01:36+00:00",
+      "matches": 12
     }
   },
   "unmatched": {
