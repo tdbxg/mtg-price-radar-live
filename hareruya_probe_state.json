@@ -43835,6 +43835,48 @@
       "cashUsd": 5.3,
       "checkedAt": "2026-12-31T20:37:24+00:00",
       "matches": 3
+    },
+    "cyberconversion": {
+      "name": "Cyber Conversion",
+      "cashUsd": 6.0,
+      "checkedAt": "2027-01-01T08:32:59+00:00",
+      "matches": 12
+    },
+    "muckdrubb": {
+      "name": "Muck Drubb",
+      "cashUsd": 6.0,
+      "checkedAt": "2027-01-01T08:32:59+00:00",
+      "matches": 1
+    },
+    "kyokisanityseclipse": {
+      "name": "Kyoki, Sanity's Eclipse",
+      "cashUsd": 6.0,
+      "checkedAt": "2027-01-01T08:32:59+00:00",
+      "matches": 2
+    },
+    "lorebroker": {
+      "name": "Lore Broker",
+      "cashUsd": 6.0,
+      "checkedAt": "2027-01-01T08:32:59+00:00",
+      "matches": 2
+    },
+    "thrummingbird": {
+      "name": "Thrummingbird",
+      "cashUsd": 5.2,
+      "checkedAt": "2027-01-01T08:32:59+00:00",
+      "matches": 6
+    },
+    "silasrennseekeradept": {
+      "name": "Silas Renn, Seeker Adept",
+      "cashUsd": 5.2,
+      "checkedAt": "2027-01-01T08:32:59+00:00",
+      "matches": 6
+    },
+    "marchesasdecree": {
+      "name": "Marchesa's Decree",
+      "cashUsd": 5.0,
+      "checkedAt": "2027-01-01T08:32:59+00:00",
+      "matches": 6
     }
   },
   "unmatched": {
