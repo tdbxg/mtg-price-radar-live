@@ -43877,6 +43877,12 @@
       "cashUsd": 5.0,
       "checkedAt": "2027-01-01T08:32:59+00:00",
       "matches": 6
+    },
+    "reaperofsheoldred": {
+      "name": "Reaper of Sheoldred",
+      "cashUsd": 5.0,
+      "checkedAt": "2027-01-02T07:53:22+00:00",
+      "matches": 1
     }
   },
   "unmatched": {
